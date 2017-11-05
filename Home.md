@@ -1,1 +1,2 @@
-Welcome to the team-2nd-Ipdong wiki!
+2기 입동팀이 목표 및 회고를 작성하는 위키입니다.
+각자 자기 페이지에 자유로운 형식으로 작성해주세요.
